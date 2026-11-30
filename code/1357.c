@@ -2,6 +2,8 @@
 
 #define ProductIdRanges 201
 
+// use hash table to *products
+
 typedef struct {
     int n, cnt;
     int discount;
